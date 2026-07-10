@@ -1,0 +1,25 @@
+{
+  "name": "darkblitz_bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DarkBlitz Systems Automation Engine",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo 'No compilation step required for backend bot core.'",
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.118.0",
+    "axios": "^1.20.0",
+    "cors": "^2.8.5",
+    "discord.js": "^14.27.0",
+    "dotenv": "^18.0.8",
+    "express": "^4.19.2",
+    "jspdf": "^4.2.1",
+    "rcon-client": "^4.2.5",
+    "stripe": "^15.12.0"
+  }
+}
